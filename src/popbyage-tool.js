@@ -116,7 +116,7 @@ PopByAge.DEFAULT_UI = {
     "dialogs": {
       "popup": ["timedisplay", "colors", "markercontrols", "moreoptions"],
       "sidebar": ["timedisplay", "colors", "markercontrols", "grouping"],
-      "moreoptions": ["opacity", "speed", "grouping", "colors", "side", "presentation", "about"],
+      "moreoptions": ["opacity", "speed", "grouping", "colors", "side", "presentation", "dataexport", "about"],
     },
     "markercontrols": {
       "disableSlice": true,
