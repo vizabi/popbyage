@@ -131,6 +131,8 @@ PopByAge.DEFAULT_UI = {
   "marker-contextmenu": {
     "primaryDim": null,
     "drilldown": null,
+    "allowExplodeTo": [],
+    "allowFoldTo": []
   },
   "time-slider": {
     "show_value": false

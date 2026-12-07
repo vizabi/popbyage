@@ -1,6 +1,6 @@
 {
   "name": "@vizabi/popbyage",
-  "version": "5.3.3",
+  "version": "5.3.4",
   "description": "Vizabi age pyrmid",
   "scripts": {
     "prepublishOnly": "npm run build",
